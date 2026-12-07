@@ -1,0 +1,20 @@
+{
+  "name": "uipath_langchain_client",
+  "package": "uipath-langchain-client",
+  "version": "1.0.0",
+  "title": "مكتبة uipath_langchain_client — مكتبة uipath_langchain_client للغة APL للغة APL",
+  "description": "مكتبة uipath_langchain_client للغة APL. كلمات عربية للغة APL تلف حزمة uipath_langchain_client.",
+  "entry": "uipath_langchain_client_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "uipath-langchain-client"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "uipath_langchain_client"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-uipath_langchain_client"
+}
