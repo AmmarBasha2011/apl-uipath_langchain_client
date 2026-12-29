@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة uipath_langchain_client للغة APL
 
 مكتبة uipath_langchain_client للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `uipath_langchain_client`.
